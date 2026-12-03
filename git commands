@@ -1,0 +1,9 @@
+git clone https://github.com/gabrieljason938-wq/signup-project.git
+cd signup-project
+
+git checkout -b feature-signup
+git branch
+
+git add signup.py
+git commit -m "Added signup feature"
+git push origin feature-signup
